@@ -1,0 +1,22 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "فلوينت_بيجمينتس_كلي_مين",
+   "path": "fluent.pygments.cli.main"
+  }
+ ],
+ "words_after": 143,
+ "funcs": 140,
+ "consts": 3,
+ "import_modules": [
+  "fluent",
+  "fluent.pygments.lexer",
+  "fluent.syntax",
+  "fluent.syntax.ast",
+  "fluent.syntax.errors",
+  "fluent.syntax.parser",
+  "fluent.syntax.serializer",
+  "fluent.syntax.stream",
+  "fluent.syntax.visitor"
+ ]
+}
