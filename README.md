@@ -24,11 +24,10 @@ pip install fluent.pygments
 
 ## الكلمات اللي بتضيفها
 
-**144 عنصراً عربياً** (الدوال: 141، الثوابت: 3).
+**143 عنصراً عربياً** (الدوال: 140، الثوابت: 3).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `فلوينت_بيجمينتس_كلي_مين` | `fluent.pygments.cli.main` | دالة |
 | `فلوينت_بيجمينتس_ليكسير_توكينيزير` | `fluent.pygments.lexer.Tokenizer` | دالة |
 | `فلوينت_بيجمينتس_ليكسير_توكينيزير_توكينيز` | `fluent.pygments.lexer.Tokenizer.tokenize` | دالة |
 | `فلوينت_بيجمينتس_ليكسير_توكينيزير_توكينيز_فاريانت` | `fluent.pygments.lexer.Tokenizer.tokenize_Variant` | دالة |
