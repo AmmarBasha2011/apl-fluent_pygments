@@ -9,7 +9,6 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 FLUENT_PYGMENTS_FUNCS = {
-    "فلوينت_بيجمينتس_كلي_مين": "fluent.pygments.cli.main",
     "فلوينت_بيجمينتس_ليكسير_توكينيزير": "fluent.pygments.lexer.Tokenizer",
     "فلوينت_بيجمينتس_ليكسير_توكينيزير_توكينيز": "fluent.pygments.lexer.Tokenizer.tokenize",
     "فلوينت_بيجمينتس_ليكسير_توكينيزير_توكينيز_فاريانت": "fluent.pygments.lexer.Tokenizer.tokenize_Variant",
@@ -158,7 +157,7 @@ FLUENT_PYGMENTS_CONSTS = {
     "فلوينت_سينتاكس_سيرياليزير_فلوينت_سيرياليزير_HAS_ينتريس": "fluent.syntax.serializer.FluentSerializer.HAS_ENTRIES",
 }
 
-IMPORT_MODULES = ['fluent', 'fluent.pygments.cli', 'fluent.pygments.lexer', 'fluent.syntax', 'fluent.syntax.ast', 'fluent.syntax.errors', 'fluent.syntax.parser', 'fluent.syntax.serializer', 'fluent.syntax.stream', 'fluent.syntax.visitor']
+IMPORT_MODULES = ["fluent", "fluent.pygments.lexer", "fluent.syntax", "fluent.syntax.ast", "fluent.syntax.errors", "fluent.syntax.parser", "fluent.syntax.serializer", "fluent.syntax.stream", "fluent.syntax.visitor"]
 IMPORT_CHECK = r"(?<![\w.])(?:fluent)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
